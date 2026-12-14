@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "home-dev",
+      "runtimeExecutable": "C:\\code\\home\\mvnw.cmd",
+      "runtimeArgs": ["-f", "C:\\code\\home\\pom.xml", "quarkus:dev", "-Dquarkus.console.enabled=false"],
+      "port": 8080
+    }
+  ]
+}

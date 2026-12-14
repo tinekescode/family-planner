@@ -1,0 +1,12 @@
+{
+  "name": "Home",
+  "short_name": "Home",
+  "description": "Our meal plan, groceries and family planning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#2f6b4f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
